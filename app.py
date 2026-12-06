@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 # Setting project paths
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent
 
 RESULTS_PATH = BASE_DIR / "data" / "lstm_results.csv"
 MODEL_PATH = BASE_DIR / "models" / "lstm_autoencoder.keras"
