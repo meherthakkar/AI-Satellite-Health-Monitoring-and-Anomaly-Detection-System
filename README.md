@@ -53,6 +53,27 @@ The project uses historical ESA OPS-SAT telemetry, including magnetometer readin
 - `01_dataset_exploration.ipynb` — Exploratory data analysis
 - `README.md` — Project documentation
 
+  ## 🖥️ Streamlit Dashboard
+
+### 1. OPS-SAT-AD Anomaly Detection
+
+![Anomaly Detection Dashboard](anomaly%20detection.jpeg)
+
+The dashboard displays anomaly scores, telemetry readings,
+severity classifications and model evaluation metrics.
+
+### 2. ESA OPS-SAT UHF Health Monitor
+
+![Satellite Health Monitor](esa%20ops-sat.jpeg)
+
+The dashboard visualises Attitude, Power and Thermal
+subsystem health using historical satellite telemetry.
+
+**Note:** The system uses historical telemetry, not a live
+satellite feed. Health classifications are project-defined
+and are not official ESA classifications.
+
+
 ## 🚀 Future Scope
 
 - Real-time satellite telemetry monitoring
